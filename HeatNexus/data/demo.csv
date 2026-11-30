@@ -1,0 +1,7 @@
+stream,type,supply_c,target_c,cp_kw_per_k
+Hot product,hot,125,55,18
+Process effluent,hot,78,58,24
+Hot condensate,hot,94,62,12
+Feed preheat,cold,38,115,24
+Wash water,cold,30,75,14
+Process water,cold,48,102,12
