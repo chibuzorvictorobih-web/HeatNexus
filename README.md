@@ -6,9 +6,8 @@ HeatNexus compares utility-only operation, direct process heat recovery, and dir
 
 ## Deploy on Streamlit Community Cloud
 
-1. Extract `HeatNexus.zip`. Create a GitHub repository named **HeatNexus** and upload the **contents** of the extracted `HeatNexus` folder. Keep `app.py`, `heatnexus.py`, `requirements.txt`, and `data/` at the repository root. Include `.streamlit/config.toml` for the dashboard theme.
-2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) and select **Create app**. Choose the repository, the branch containing your files (typically `main`), and **`app.py`** as the main file path.
-3. Select **Python 3.12** in Advanced settings, then deploy. No API keys or secrets are required. Open the app and click **Calculate**.
+1. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) and select **Create app**. Choose `chibuzorvictorobih-web/HeatNexus`, branch `main`, and **`app.py`** as the main file path.
+2. Select **Python 3.12** in Advanced settings, then deploy. No API keys or secrets are required. Open the app and click **Calculate**.
 
 [Official Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
