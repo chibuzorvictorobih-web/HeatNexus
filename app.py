@@ -18,7 +18,7 @@ from heatnexus import (
 
 DATA = Path(__file__).resolve().parent / "data"
 TEAL, ORANGE, NAVY = "#087C71", "#C35327", "#315C82"
-OPTIONS = ["Fictional process plant", "Published four-stream benchmark", "Upload a CSV"]
+OPTIONS = ["Fictional process plant", "4-stream benchmark", "Upload a CSV"]
 
 st.set_page_config(page_title="HeatNexus | Industrial Heat Integration", layout="wide")
 st.title("HeatNexus")
