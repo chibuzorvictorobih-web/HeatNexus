@@ -26,7 +26,7 @@ st.markdown("**Industrial heat integration, waste heat recovery and techno-econo
 
 with st.sidebar:
     st.header("Study inputs")
-    dataset = st.selectbox("Stream dataset", OPTIONS)
+    dataset = st.radio("Stream dataset", OPTIONS)
     st.download_button("Download example CSV", (DATA / "demo.csv").read_bytes(),
                        file_name="heatnexus_streams.csv", mime="text/csv")
     st.caption("All temperatures use °C. Heat duties use kW and heat capacity flows use kW/K.")
